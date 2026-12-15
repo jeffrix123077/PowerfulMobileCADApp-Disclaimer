@@ -1,5 +1,5 @@
 Disclaimer
-Vectora CAD is a design and drafting aid. It does not replace review by a qualified architect, engineer, surveyor, manufacturer, or other licensed professional.
+Powerful Mobile CAD App is a design and drafting aid. It does not replace review by a qualified architect, engineer, surveyor, manufacturer, or other licensed professional.
 
 Always independently verify dimensions, tolerances, calculations, code compliance, site conditions, and file compatibility before construction, fabrication, manufacturing, or any safety-critical use.
 
